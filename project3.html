@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+
+    <style>
+        /* Type Selector */
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header, footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        section {
+            padding: 25px;
+            margin: 15px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        /* ID Selector */
+        #my-name {
+            font-size: 40px;
+            color: #f1c40f;
+        }
+
+        /* Class Selector */
+        .skill-list {
+            color: #2c3e50;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        form input,
+        form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+        }
+
+        form button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        form button:hover {
+            background-color: #f1c40f;
+            color: black;
+        }
+
+        iframe {
+            width: 100%;
+            height: 400px;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="my-name">Vansh Mehta</h1>
+        <p>Front-End Developer | Web Designer</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#demo">Demo</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am Vansh Mehta, an aspiring web developer passionate about
+            creating responsive and user-friendly websites. I enjoy learning new
+            technologies and building projects that solve real-world problems.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Python</li>
+            <li>JavaScript Basics</li>
+            <li>Responsive Web Design</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <table>
+            <tr>
+                <th>Project Name</th>
+                <th>Technology</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Personal Portfolio</td>
+                <td>HTML & CSS</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>Digital Food Menu</td>
+                <td>HTML & CSS</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>Student Registration Form</td>
+                <td>HTML & CSS</td>
+                <td>Completed</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo">
+        <h2>Project Demo</h2>
+
+        <iframe
+            src="https://www.youtube.com/embed/UB1O30fR-EE"
+            title="HTML Tutorial">
+        </iframe>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email" required>
+
+            <label>Message:</label>
+            <textarea rows="5"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Vansh Mehta | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
